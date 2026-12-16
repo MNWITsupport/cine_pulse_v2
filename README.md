@@ -11,6 +11,14 @@ These links never change. The files behind them are replaced on every release, s
 | **Admin** (theatre server) | [CinePulse-Admin-Windows.exe](https://github.com/MNWITsupport/cine_pulse_v2/releases/download/installers-latest/CinePulse-Admin-Windows.exe) | [CinePulse-Admin-Ubuntu.deb](https://github.com/MNWITsupport/cine_pulse_v2/releases/download/installers-latest/CinePulse-Admin-Ubuntu.deb) |
 | **Counter** (ticket desk) | [CinePulse-Counter-Windows.exe](https://github.com/MNWITsupport/cine_pulse_v2/releases/download/installers-latest/CinePulse-Counter-Windows.exe) | [CinePulse-Counter-Ubuntu.deb](https://github.com/MNWITsupport/cine_pulse_v2/releases/download/installers-latest/CinePulse-Counter-Ubuntu.deb) |
 
+## Current versions
+
+| Part | Version | How it updates |
+|---|---|---|
+| Admin app | 1.0.6 | Windows: **Update now** in the app. Ubuntu: install the new `.deb`. |
+| Server pack (database, backend, web screens) | 1.0.5 | **Update now** in the Admin, on Windows and Ubuntu. |
+| Counter app | 1.0.2 | **Update now** on its start screen, on Windows and Ubuntu. |
+
 ## New install
 
 1. Download the file for your system and app (table above).
@@ -25,7 +33,11 @@ These links never change. The files behind them are replaced on every release, s
 | App | Windows | Ubuntu |
 |---|---|---|
 | **Admin** | Open the app and click **Update now** (app and server pack). No download needed. | Click **Update now** for the server pack. For the app itself, download the new `.deb` and run `sudo apt install ./CinePulse-Admin-Ubuntu.deb` again. |
-| **Counter** | From version 1.0.2 it offers updates by itself. On 1.0.0 or 1.0.1, install the new `.exe` once. | Download the new `.deb` and install it again. |
+| **Counter** | **Update now** appears on the start screen when a newer version exists (also **App → Check for updates…**). | The same screen: **Update now** downloads the new `.deb`, installs it with apt and asks for your password. |
+
+- **Counter 1.0.0 or 1.0.1** has no update screen. Install the Counter file from the table above once; after that it updates itself.
+- The Counter's screens (selling, shifts, reports) come from the Admin's server pack, so the Admin's **Update now** updates them too.
+- After updating, delete the old Windows desktop shortcut and make a new one so the new icon shows.
 
 ## What the releases contain
 
