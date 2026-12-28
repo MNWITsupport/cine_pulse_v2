@@ -13,11 +13,13 @@ These links never change. The files behind them are replaced on every release, s
 
 ## Current versions
 
+These badges read the live release files, so they change by themselves after each release (allow a few minutes).
+
 | Part | Version | How it updates |
 |---|---|---|
-| Admin app | 1.0.6 | Windows: **Update now** in the app. Ubuntu: install the new `.deb`. |
-| Server pack (database, backend, web screens) | 1.0.5 | **Update now** in the Admin, on Windows and Ubuntu. |
-| Counter app | 1.0.2 | **Update now** on its start screen, on Windows and Ubuntu. |
+| Admin app | ![Admin app version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FMNWITsupport%2Fcine_pulse_v2%2Freleases%2Fdownload%2Fapp-latest%2Flatest.json&query=%24.version&label=version&prefix=v&color=blue) | Windows: **Update now** in the app. Ubuntu: install the new `.deb`. |
+| Server pack (database, backend, web screens) | ![Server pack version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FMNWITsupport%2Fcine_pulse_v2%2Freleases%2Fdownload%2Fruntime-latest%2Fruntime-manifest-win-x64.json&query=%24.version&label=version&prefix=v&color=blue) | **Update now** in the Admin, on Windows and Ubuntu. |
+| Counter app | ![Counter app version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FMNWITsupport%2Fcine_pulse_v2%2Freleases%2Fdownload%2Fcounter-latest%2Flatest.json&query=%24.version&label=version&prefix=v&color=blue) | **Update now** on its start screen, on Windows and Ubuntu. |
 
 ## New install
 
